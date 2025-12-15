@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>북 큐레이터 - 도서 발견 및 추천</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1>📚 북 큐레이터</h1>
+            </div>
+            <div class="nav-links">
+                <button id="searchBtn" class="nav-btn active">도서 검색</button>
+                <button id="libraryBtn" class="nav-btn">내 서재</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Search Section -->
+        <section id="searchSection" class="section active">
+            <div class="container">
+                <h2>도서 발견하기</h2>
+                <div class="search-form">
+                    <input type="text" id="searchInput" placeholder="제목, 저자, 키워드로 검색하세요...">
+                    <button id="searchButton">검색</button>
+                </div>
+                <div id="searchResults" class="search-results"></div>
+            </div>
+        </section>
+
+        <!-- Library Section -->
+        <section id="librarySection" class="section">
+            <div class="container">
+                <h2>내가 큐레이션한 도서</h2>
+                <div id="libraryGrid" class="library-grid"></div>
+            </div>
+        </section>
+
+        <!-- Book Detail Modal -->
+        <div id="bookModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div id="bookDetails"></div>
+            </div>
+        </div>
+
+        <!-- Add Recommendation Modal -->
+        <div id="recommendModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div id="recommendForm"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
